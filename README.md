@@ -27,28 +27,24 @@ This repository is divided into two progressive analytical phases:
 
 ## Repository Structure
 
-### Part 1: Exploratory Data Analysis (EDA)
-
-| Script | Focus Area | Key Questions Answered |
-| :--- | :--- | :--- |
-| `01_database_exploration.sql` | Schema & Metadata | What tables and columns exist in the database? |
-| `02_dimensions_exploration.sql` | Dimension Profiling | What countries, product categories, and subcategories exist? |
-| `03_date_range_exploration.sql` | Time Boundaries | What is the full sales timeline and customer age range? |
-| `04_measures_exploration.sql` | Core KPIs | What are total sales, total items sold, average price, total orders, and active customers? |
-| `05_magnitude_analysis.sql` | Volume & Distribution | How do revenue and customer counts break down by country, gender, and category? |
-| `06_ranking_analysis.sql` | Top & Bottom Performers | Which products and customers generate the highest and lowest revenue? |
-
-### Part 2: Advanced Data Analytics & Reporting
-
-| Script | Focus Area | Key Questions Answered |
-| :--- | :--- | :--- |
-| `07_change_over_time_analysis.sql` | Trend & Seasonality | How do sales, customer acquisition, and order volumes fluctuate by year and month? |
-| `08_cumulative_analysis.sql` | Running Totals | What is the cumulative revenue growth and moving average price over time? |
-| `09_performance_analysis.sql` | Benchmarking (YoY) | How does each product's yearly performance compare to its historical average and prior year? |
-| `10_part_to_whole_analysis.sql` | Contribution Share | Which product categories contribute the largest percentage of overall company revenue? |
-| `11_data_segmentation.sql` | Customer & Product Tiers | How do customers segment into VIP, Regular, and New tiers, and how are products distributed across cost brackets? |
-| `12_report_customers.sql` | Customer Reporting View | Consolidates customer demographics, recency, lifespan, AOV, and monthly spend into `gold.report_customers`. |
-| `13_report_products.sql` | Product Reporting View | Consolidates product performance tiers, lifespan, average order revenue, and monthly revenue into `gold.report_products`. |
+sql-data-analytics-project/
+├── scripts/
+│   ├── eda/
+│   │   ├── 01_database_exploration.sql
+│   │   ├── 02_dimensions_exploration.sql
+│   │   ├── 03_date_range_exploration.sql
+│   │   ├── 04_measures_exploration.sql
+│   │   ├── 05_magnitude_analysis.sql
+│   │   └── 06_ranking_analysis.sql
+│   └── advanced_analytics/
+│       ├── 07_change_over_time_analysis.sql
+│       ├── 08_cumulative_analysis.sql
+│       ├── 09_performance_analysis.sql
+│       ├── 10_part_to_whole_analysis.sql
+│       ├── 11_data_segmentation.sql
+│       ├── 12_report_customers.sql
+│       └── 13_report_products.sql
+└── README.md
 
 ---
 
