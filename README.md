@@ -27,6 +27,7 @@ This repository is divided into two progressive analytical phases:
 
 ## Repository Structure
 
+```text
 sql-data-analytics-project/
 ├── scripts/
 │   ├── eda/
