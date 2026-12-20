@@ -62,7 +62,7 @@ This repository is divided into two progressive analytical phases:
 
 ## How to Run This Project
 
-1. Ensure the Gold layer tables (`gold.fact_sales`, `gold.dim_customers`, `gold.dim_products`) are loaded in your SQL Server instance (via the [SQL Data Warehouse Project](https://github.com/tulasikrishnamurthy28/SQL-Data-warehouse-Project) or `00_init_database.sql`).
+1. Ensure the Gold layer views (`gold.fact_sales`, `gold.dim_customers`, `gold.dim_products`) are built in your SQL Server instance (via the [SQL Data Warehouse Project](https://github.com/tulasikrishnamurthy28/SQL-Data-warehouse-Project)).
 2. Open the scripts in **SQL Server Management Studio (SSMS)** in numerical order (`01` through `13`).
 3. Execute `12_report_customers.sql` and `13_report_products.sql` to create the final analytical views, then query them directly using `SELECT * FROM gold.report_customers;` or `SELECT * FROM gold.report_products;`.
 
@@ -70,4 +70,4 @@ This repository is divided into two progressive analytical phases:
 
 ## Acknowledgments
 
-Project framework and dataset inspired by [Baraa Khatib Salkini (DataWithBaraa)](https://github.com). All SQL scripts, queries, and reporting views were written and executed in SQL Server Management Studio as part of my Data Analytics portfolio.
+Project framework and dataset inspired by [Baraa Khatib Salkini (DataWithBaraa)](https://github.com/DataWithBaraa/sql-data-analytics-project). All SQL scripts, queries, and reporting views were written and executed in SQL Server Management Studio as part of my Data Analytics portfolio.
